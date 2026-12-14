@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Енциклопедія Авіації України</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=search" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-container">
+
+            <div class="logo"></div>
+
+            <nav aria-label="Головне меню">
+                <ul class="menu">
+                    <li id='img1'><a href="#fighters"><img class='fighticon' src="icons/Fighter2.png" alt="Винищувачі" width="100" height="100">Винищувачі</a></li>
+                    <li><a href="#cas"><img class='casicon' src="icons/Cas2.png" alt="Ударна авіація" width="100" height="100">Ударна авіація</a></li>
+                    <li><a href="#isr"><img class='isricon' src="icons/Isr2.png" alt="Розвідувальні" width="100" height="100">Розвідувальні</a></li>
+                    <li><a href="#transport"><img class='tranicon' src="icons/Transport2.png" alt="Військово-транспортні" width="100" height="100">Військово-транспортні</a></li>
+                    <li><a href="#rotor"><img class='rotoricon' src="icons/Rotor2.png" alt="Гелікоптери" width="100" height="100">Гелікоптери</a></li>
+                    <li><a href="#uav"><img class='uavicon' src="icons/Uav2.png" alt="БпЛА" width="100" height="100">БпЛА</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <section id="about">
+        <main class="container">
+            <p>
+                Українські повітряні сили пройшли через багато періодів, починаючи зі старих радянських "кукурудзників",
+                закінчуючи найновішими модифікаціями американських F-16. В цій збірці зображена сучасна авіація повітряних сил, яка
+                активно використовується ЗСУ сьогодні.
+            </p>
+    </section>
+
+    <form id="search-form"> <!--пошук робочий-->
+        <div class="searchbar">            
+            <input type="search" id="site-search" placeholder="Введіть назву моделі...">
+
+            <button type="submit"><span class="search-icon material-symbols-outlined">search</span></button>
+        </div>
+    </form>
+
+    <div id="search-results"></div>
+
+    <section class="aircraft-section" id="fighters">
+        <h2 class="category-title">Винищувачі</h2>
+        <div class="aircraft-grid"></div>
+    </section>
+    <section class="aircraft-section" id="cas">
+        <h2 class="category-title">Ударна авіація</h2>
+        <div class="aircraft-grid"></div>
+    </section>
+    <section class="aircraft-section" id="isr">
+        <h2 class="category-title">Розвідувальні</h2>
+        <div class="aircraft-grid"></div>
+    </section>
+    <section class="aircraft-section" id="transport">
+        <h2 class="category-title">Військово-транспортні</h2>
+        <div class="aircraft-grid"></div>
+    </section>
+    <section class="aircraft-section" id="rotor">
+        <h2 class="category-title">Гелікоптери</h2>
+        <div class="aircraft-grid"></div>
+    </section>
+    <section class="aircraft-section" id="uav">
+        <h2 class="category-title">БпЛА</h2>
+        <div class="aircraft-grid"></div>
+    </section>
+
+    <div id="background"> <!-- шаблон модального вікна -->
+        <div id="window">
+            <h2 id="plname"></h2>
+            <p id="descrip"></p>
+            <img id="img" src="" alt="" style="width: 100%;">
+            <p>Характеристики:</p>
+            <div id="table-container"></div>
+            <button id='close-button' onclick="closePlane()">Закрити</button>
+        </div>
+    </div>
+    <footer>
+        <p>Сайт був зроблений як фінальний проєкт по предмету Основи Web-розробки. Автори: Сербіна Анастасія та Глинянчук Олексій, КІПЗс-25-1.</p>
+        <p>Івано-Франківськ, 2026</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+
